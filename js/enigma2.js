@@ -1,4 +1,4 @@
-const countries = ["Síria", "Alemanha", "Turquia", "Qatar"]
+const countries = ["Síria", "Alemanha", "Turquia", "Grécia"]
 
 const country1 = document.getElementById("country1")
 const country2 = document.getElementById("country2")
