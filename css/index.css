@@ -19,6 +19,7 @@
 
 #charade #container1 {
     min-width: 20vw;
+    max-width: 50vw;
     display: flex;
     flex-direction: column;
     background: #fff;
@@ -40,6 +41,28 @@
     background: #164cff;
     color: #fff;
     cursor: pointer;
+}
+
+#charade #container2 {
+    display: none;
+    min-width: 20vw;
+    max-width: 50vw;
+    flex-direction: column;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+#charade #container2 ol {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#charade #container2 ol li {
+    font-size: 20px;
 }
 
 #errorMessage {
