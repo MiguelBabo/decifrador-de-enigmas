@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decifrador de Enigmas</title>
+
+    <link rel="stylesheet" href="./css/index.css">
+
+    <script defer src="./js/enigma2.js"></script>
+</head>
+<body>
+    <section id="charade">
+        <div id="container1">
+            <h3>Para receber as intruções finais, insira o nome dos países encontrados:</h3>
+
+            <input id="country1" type="text" placeholder="País 1">
+            <input id="country2" type="text" placeholder="País 2">
+            <input id="country3" type="text" placeholder="País 3">
+            <input id="country4" type="text" placeholder="País 4">
+
+            <span id="errorMessage">Um pais está incorreto, tente novamente!</span>
+
+            <button id="sendButton">Enviar</button>
+        </div>
+
+        <div id="container2">
+            <h3>Pistas para o enigma final:</h3>
+            <ol>
+                <li>A pessoa da Turquia chegou em 4º lugar.</li>
+                <li>A pessoa da Síria chegou imediatamente após a pessoa da Alemanha.</li>
+                <li>O Kit Médico foi trazido pela pessoa que chegou em 2º lugar.</li>
+                <li>A pessoa da Grécia trouxe os Cobertores.</li>
+                <li>Quem trouxe os Documentos chegou depois da pessoa da Grécia.</li>
+                <li>A pessoa da Alemanha não chegou em 2º lugar.</li>
+                <li>Quem trouxe os Alimentos chegou antes da pessoa da Grécia.</li>
+                <li>A pessoa da Síria não trouxe os Alimentos.</li>
+            </ol>
+        </div>
+    </section>
+</body>
+</html>

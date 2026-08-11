@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+#charade {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #353535;
+}
+
+#charade #container1 {
+    min-width: 20vw;
+    max-width: 50vw;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+#charade #container1 input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid hsla(0, 0%, 0%, 0.3);
+}
+
+#charade #container1 button {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid hsla(0, 0%, 0%, 0.3);
+    background: #164cff;
+    color: #fff;
+    cursor: pointer;
+}
+
+#charade #container2 {
+    display: none;
+    min-width: 20vw;
+    max-width: 50vw;
+    flex-direction: column;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+#charade #container2 ol {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#charade #container2 ol li {
+    font-size: 20px;
+}
+
+#errorMessage {
+    color: #ff2929;
+    display: none;
+}
